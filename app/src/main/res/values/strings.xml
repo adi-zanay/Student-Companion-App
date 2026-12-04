@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Student_Companion</string>
+    <string name="no_classes_scheduled">No classes scheduled for %1$s</string>
+</resources>
