@@ -4,11 +4,13 @@ An Android-based application designed to help students manage their academic act
 
 
 
+
 ## Project Overview
 
 The Student Companion App is developed as part of an MCA academic project. Its main purpose is to provide students with convenient access to important academic information, including class timetables, attendance records, assignments, and college notifications.
 
 The application is developed using Java and XML in Android Studio, with Firebase services used for authentication and cloud database management.
+
 
 
 
@@ -30,6 +32,7 @@ The application is developed using Java and XML in Android Studio, with Firebase
 
 
 
+
 ## Technologies Used
 
 | Technology | Purpose |
@@ -40,6 +43,7 @@ The application is developed using Java and XML in Android Studio, with Firebase
 | Firebase Authentication | Student registration and login |
 | Cloud Firestore | Cloud database and data management |
 | Gradle | Project build and dependency management |
+
 
 
 
@@ -56,6 +60,7 @@ The application is developed using Java and XML in Android Studio, with Firebase
 5. Assignments
 
 6. Notifications
+
 
 
 
@@ -84,6 +89,7 @@ The application is developed using Java and XML in Android Studio, with Firebase
 
 
 
+
 ## Firebase Configuration
 
 This project uses Firebase Authentication and Cloud Firestore.
@@ -92,9 +98,7 @@ To configure Firebase for your local installation:
 
 1. Create a Firebase project through the \[Firebase Console](https://console.firebase.google.com/).
 
-2. Register an Android application using the package name:
-
-&#x20;  `com.example.student\_companion`
+2. Register an Android application using the package name: &#x20;  `com.example.student\_companion`
 
 3. Download the `google-services.json` configuration file.
 
@@ -107,7 +111,9 @@ To configure Firebase for your local installation:
 7. Open the project in Android Studio and allow Gradle to sync.
 
 
-**Note:** The Firebase configuration file is intentionally excluded from this repository.
+
+###**Note:** The Firebase configuration file is intentionally excluded from this repository.
+
 
 
 
@@ -127,9 +133,11 @@ To configure Firebase for your local installation:
 
 
 
+
 ## Project Limitations
 
 The current version focuses on the core academic management features. Study Materials and My Profile options are displayed on the dashboard but are not fully implemented. Automated push notifications and online assignment submission are also outside the current implementation.
+
 
 
 
@@ -147,9 +155,11 @@ The current version focuses on the core academic management features. Study Mate
 
 
 
+
 ## Author
 
 **Developed as an MCA Academic Project**
+
 
 **Project Name:** Student Companion App  
 
