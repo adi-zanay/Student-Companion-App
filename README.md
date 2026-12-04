@@ -43,21 +43,19 @@ The application is developed using Java and XML in Android Studio, with Firebase
 
 
 
-\## Application Modules
+## Application Modules
 
+1. Login and Registration
 
+2. Student Dashboard
 
-1\. Login and Registration
+3. Timetable
 
-2\. Student Dashboard
+4. Attendance
 
-3\. Timetable
+5. Assignments
 
-4\. Attendance
-
-5\. Assignments
-
-6\. Notifications
+6. Notifications
 
 
 
@@ -86,103 +84,80 @@ The application is developed using Java and XML in Android Studio, with Firebase
 
 
 
-\## Firebase Configuration
-
-
+## Firebase Configuration
 
 This project uses Firebase Authentication and Cloud Firestore.
 
-
-
 To configure Firebase for your local installation:
 
+1. Create a Firebase project through the \[Firebase Console](https://console.firebase.google.com/).
 
-
-1\. Create a Firebase project through the \[Firebase Console](https://console.firebase.google.com/).
-
-2\. Register an Android application using the package name:
-
-
+2. Register an Android application using the package name:
 
 &#x20;  `com.example.student\_companion`
 
+3. Download the `google-services.json` configuration file.
+
+4. Place the file inside the `app/` directory.
+
+5. Enable Email/Password authentication in Firebase Authentication.
+
+6. Create a Cloud Firestore database and configure the required security rules.
+
+7. Open the project in Android Studio and allow Gradle to sync.
 
 
-3\. Download the `google-services.json` configuration file.
-
-4\. Place the file inside the `app/` directory.
-
-5\. Enable Email/Password authentication in Firebase Authentication.
-
-6\. Create a Cloud Firestore database and configure the required security rules.
-
-7\. Open the project in Android Studio and allow Gradle to sync.
-
-
-
-\*\*Note:\*\* The Firebase configuration file is intentionally excluded from this repository.
+**Note:** The Firebase configuration file is intentionally excluded from this repository.
 
 
 
-\## Installation and Setup
+## Installation and Setup
+
+1. Clone or download this repository.
+
+2. Open the project in Android Studio.
+
+3. Complete the Firebase configuration described above.
+
+4. Allow Gradle to sync the project dependencies.
+
+5. Connect an Android device or start an Android emulator.
+
+6. Build and run the application.
 
 
 
-1\. Clone or download this repository.
-
-2\. Open the project in Android Studio.
-
-3\. Complete the Firebase configuration described above.
-
-4\. Allow Gradle to sync the project dependencies.
-
-5\. Connect an Android device or start an Android emulator.
-
-6\. Build and run the application.
-
-
-
-\## Project Limitations
-
-
+## Project Limitations
 
 The current version focuses on the core academic management features. Study Materials and My Profile options are displayed on the dashboard but are not fully implemented. Automated push notifications and online assignment submission are also outside the current implementation.
 
 
 
-\## Future Enhancements
+## Future Enhancements
+
+- Implement a complete student profile management module.
+
+- Add study material upload and download functionality.
+
+- Introduce automated push notifications.
+
+- Enable online assignment submission.
+
+- Improve the application with additional academic management features.
 
 
 
-\- Implement a complete student profile management module.
+## Author
 
-\- Add study material upload and download functionality.
+**Developed as an MCA Academic Project**
 
-\- Introduce automated push notifications.
+**Project Name:** Student Companion App  
 
-\- Enable online assignment submission.
-
-\- Improve the application with additional academic management features.
+**Specialization:** Artificial Intelligence and Machine Learning
 
 
 
-\## Author
-
-
-
-\*\*Developed as an MCA Academic Project\*\*
-
-
-
-\*\*Project Name:\*\* Student Companion App  
-
-\*\*Specialization:\*\* Artificial Intelligence and Machine Learning
-
-
-
-\## License
-
-
+## License
 
 This project is developed for academic and learning purposes.
 
