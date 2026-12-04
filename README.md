@@ -1,40 +1,32 @@
-\# Student Companion App
-
-
+# Student Companion App
 
 An Android-based application designed to help students manage their academic activities through a centralized platform.
 
 
 
-\## Project Overview
-
-
+## Project Overview
 
 The Student Companion App is developed as part of an MCA academic project. Its main purpose is to provide students with convenient access to important academic information, including class timetables, attendance records, assignments, and college notifications.
-
-
 
 The application is developed using Java and XML in Android Studio, with Firebase services used for authentication and cloud database management.
 
 
 
-\## Key Features
+## Key Features
 
+- **Student Registration and Login:** Secure user authentication using Firebase Authentication.
 
+- **Dashboard:** Personalized dashboard with navigation to the available modules.
 
-\- \*\*Student Registration and Login:\*\* Secure user authentication using Firebase Authentication.
+- **Timetable Management:** View weekly class schedules, including subjects, timings, classrooms, and faculty details.
 
-\- \*\*Dashboard:\*\* Personalized dashboard with navigation to the available modules.
+- **Attendance Management:** View subject-wise attendance and automatically calculate the overall attendance percentage.
 
-\- \*\*Timetable Management:\*\* View weekly class schedules, including subjects, timings, classrooms, and faculty details.
+- **Assignment Management:** View assignment details, due dates, and individual submission statuses.
 
-\- \*\*Attendance Management:\*\* View subject-wise attendance and automatically calculate the overall attendance percentage.
+- **Notifications:** Access academic announcements, reminders, and important notices.
 
-\- \*\*Assignment Management:\*\* View assignment details, due dates, and individual submission statuses.
-
-\- \*\*Notifications:\*\* Access academic announcements, reminders, and important notices.
-
-\- \*\*Cloud Database:\*\* Store and retrieve academic information using Firebase Cloud Firestore.
+- **Cloud Database:** Store and retrieve academic information using Firebase Cloud Firestore.
 
 
 
