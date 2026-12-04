@@ -167,7 +167,22 @@ The current version focuses on the core academic management features. Study Mate
 
 
 
+
+
 ## License
 
 This project is developed for academic and learning purposes.
 
+
+
+
+## Application Screenshots
+
+### 1. Login Screen
+![Login Screen]()
+
+### 2. Student Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 3. Attendance Screen
+![Attendance](screenshots/attendance.png)
