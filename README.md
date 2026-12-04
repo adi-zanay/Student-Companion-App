@@ -179,7 +179,7 @@ This project is developed for academic and learning purposes.
 ## Application Screenshots
 
 ### 1. Login Screen
-![Login Screen]()
+![Login Screen](Screenshots/login_screen.png)
 
 ### 2. Student Dashboard
 ![Dashboard](screenshots/dashboard.png)
