@@ -179,8 +179,13 @@ This project is developed for academic and learning purposes.
 ## Application Screenshots
 
 <p align="center">
-    <img src="Screenshots/login_screen.png" width="220">
-    <img src="Screenshots/reg_screen.png" width="220">
-    <img src="Screenshots/login_screen.png" width="180">
-    <img src="Screenshots/login_screen.png" width="180">
+    <img src="Screenshots/login_screen.png" width="250">
+    <img src="Screenshots/reg_screen.png" width="250">
+    <img src="Screenshots/dash_screen.png" width="250">
+</p>
+<p aligh="center">
+    <img src="Screenshots/timetable_screen.png" width="250">
+    <img src="Screenshots/attendance_screen.png" width="250">
+    <img src="Screenshots/assign_screen.png" width="250">
+    <img src="Screenshots/notifi_screen.png" width="250">
 </p>
