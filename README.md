@@ -69,7 +69,7 @@ The application is developed using Java and XML in Android Studio, with Firebase
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
