@@ -179,10 +179,12 @@ This project is developed for academic and learning purposes.
 ## Application Screenshots
 
 ### 1. Login Screen
-![Login Screen](Screenshots/login_screen.png)
+<img src="Screenshots/login_screen.png" width="180">
 
-### 2. Student Dashboard
-![Dashboard](screenshots/dashboard.png)
 
-### 3. Attendance Screen
-![Attendance](screenshots/attendance.png)
+<p align="center">
+    <img src="Screenshots/login_screen.png" width="180">
+    <img src="Screenshots/reg_screen.png" width="180">
+    <img src="Screenshots/login_screen.png" width="180">
+    <img src="Screenshots/login_screen.png" width="180">
+</p>
