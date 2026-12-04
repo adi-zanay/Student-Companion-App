@@ -71,59 +71,26 @@ The application is developed using Java and XML in Android Studio, with Firebase
 
 ## Project Structure
 
-
-
-```text
-
-STUDENT\_COMPANION\_CAPSTONE/
-
-│
-
-├── app/
-
-│   ├── src/
-
-│   │   └── main/
-
-│   │       ├── java/
-
-│   │       │   └── com/example/student\_companion/
-
-│   │       │       ├── MainActivity.java
-
-│   │       │       ├── RegisterActivity.java
-
-│   │       │       ├── DashboardActivity.java
-
-│   │       │       ├── TimetableActivity.java
-
-│   │       │       ├── AttendanceActivity.java
-
-│   │       │       ├── AssignmentsActivity.java
-
-│   │       │       └── NotificationsActivity.java
-
-│   │       │
-
-│   │       ├── res/
-
-│   │       └── AndroidManifest.xml
-
-│   │
-
-│   └── build.gradle.kts
-
-│
-
-├── gradle/
-
-├── build.gradle.kts
-
-├── settings.gradle.kts
-
-└── README.md
-
-```
+    STUDENT_COMPANION_CAPSTONE/
+    ├── app/
+    │   ├── src/
+    │   │   └── main/
+    │   │       ├── java/
+    │   │       │   └── com/example/student_companion/
+    │   │       │       ├── MainActivity.java
+    │   │       │       ├── RegisterActivity.java
+    │   │       │       ├── DashboardActivity.java
+    │   │       │       ├── TimetableActivity.java
+    │   │       │       ├── AttendanceActivity.java
+    │   │       │       ├── AssignmentsActivity.java
+    │   │       │       └── NotificationsActivity.java
+    │   │       ├── res/
+    │   │       └── AndroidManifest.xml
+    │   └── build.gradle.kts
+    ├── gradle/
+    ├── build.gradle.kts
+    ├── settings.gradle.kts
+    └── README.md
 
 
 
