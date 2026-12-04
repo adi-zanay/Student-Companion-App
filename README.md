@@ -112,7 +112,7 @@ To configure Firebase for your local installation:
 
 
 
-###**Note:** The Firebase configuration file is intentionally excluded from this repository.
+### *Note:* The Firebase configuration file is intentionally excluded from this repository.
 
 
 
