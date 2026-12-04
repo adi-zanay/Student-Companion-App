@@ -184,8 +184,8 @@ This project is developed for academic and learning purposes.
     <img src="Screenshots/dash_screen.png" width="250">
 </p>
 <p aligh="center">
-    <img src="Screenshots/timetable_screen.png" width="200">
-    <img src="Screenshots/attendance_screen.png" width="200">
-    <img src="Screenshots/assign_screen.png" width="200">
-    <img src="Screenshots/notifi_screen.png" width="200">
+    <img src="Screenshots/timetable_screen.png" width="240">
+    <img src="Screenshots/attendance_screen.png" width="240">
+    <img src="Screenshots/assign_screen.png" width="240">
+    <img src="Screenshots/notifi_screen.png" width="240">
 </p>
