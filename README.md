@@ -178,13 +178,9 @@ This project is developed for academic and learning purposes.
 
 ## Application Screenshots
 
-### 1. Login Screen
-<img src="Screenshots/login_screen.png" width="180">
-
-
 <p align="center">
-    <img src="Screenshots/login_screen.png" width="180">
-    <img src="Screenshots/reg_screen.png" width="180">
+    <img src="Screenshots/login_screen.png" width="220">
+    <img src="Screenshots/reg_screen.png" width="220">
     <img src="Screenshots/login_screen.png" width="180">
     <img src="Screenshots/login_screen.png" width="180">
 </p>
