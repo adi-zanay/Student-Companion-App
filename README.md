@@ -38,24 +38,15 @@ The application is developed using Java and XML in Android Studio, with Firebase
 
 
 
-\## Technologies Used
-
-
+## Technologies Used
 
 | Technology | Purpose |
-
 |---|---|
-
 | Java | Application logic and functionality |
-
 | XML | User interface design |
-
 | Android Studio | Development environment |
-
 | Firebase Authentication | Student registration and login |
-
 | Cloud Firestore | Cloud database and data management |
-
 | Gradle | Project build and dependency management |
 
 
